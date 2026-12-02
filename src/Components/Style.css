@@ -1,0 +1,534 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-wrapper{
+    background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+    position: fixed;
+    width: 100%;
+}
+.internal-wrapper ul{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+}
+.internal-wrapper{
+    width: 1200px;
+    /* width: 100%; */
+    margin: 0 auto;
+    padding: 0 10px 1px ;
+    
+}
+.link-wrapper a{
+    color: black;
+    text-decoration: none;
+    opacity: 0.8;
+    font-size: 12px;
+}
+.link-wrapper li{
+    /* width: 1200px; */
+    list-style: none;
+    padding: 10px 0 8px;
+    height: 25px;
+}
+.link-wrapper img{
+    width: 16px;
+}
+
+
+.iPhone{
+    background-color: #F5F5F7;
+    text-align: center;
+    background-image: url('resources/hero_iphone_family__fuz5j2v5xx6y_mediumtall.jpg');
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: bottom;
+    background-size: 67%;
+    background-repeat: no-repeat;
+    height: 110vh;
+    cursor: pointer;
+}
+
+ h1{
+    padding-top: 50px;
+ }
+.ip-17{
+    padding-top:45px;
+    font-size: 28px;
+    padding-bottom: 7px;
+    font-weight: lighter;
+}
+.desc{
+    font-size: 26px;
+    /* width: 300px; */
+    padding-bottom: 7px;
+
+}
+
+.watch{
+    background-image: url('resources/hero_apple_watch_ny__c8f1tzaoa72a_large.jpg');
+    text-align: center;
+    margin-top: 10px; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 105vh;
+    max-width: 100%;
+    cursor: pointer;
+}
+.watch-series{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.watch-series img{
+    max-width: 400px;
+}
+
+
+.ipad {
+  background-image: url('resources/hero_ipad_air_avail__c34ycq52exg2_largetall.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.ipad-air{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.ipad-air img{
+    max-width: 350px;
+}
+.whole{
+    display: flex;
+    margin: 12px;
+}
+.fitness{
+  text-align: center;
+  background-image: url('resources/promo_apple_fitness_plus_ny__di8hyqkgekya_large_2x.jpg') ;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; 
+  width: 50%;
+  margin-right: 10px; 
+  cursor: pointer;
+}
+.fit{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.fit img{
+    width: 170px;
+}
+.descpm{
+    font-size: 20px;
+    padding-bottom: 7px;
+}
+.ipad-air img{
+    max-width: 350px;
+}
+.linktext{
+    text-decoration: none;
+    color: #7C7C80;
+    font-size: 13px;
+    font-weight: 500;
+}
+.mac{
+  background-image: url('resources/promo_macbook_pro_m5__gnwzdhijhm6a_large_2x.jpg') ;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; 
+  width: 50%;
+  color: white;
+  text-align: center;
+  cursor: pointer;
+}
+.macb{
+    font-size: 20px;
+}
+.watch-ultra{
+  text-align: center;
+  background-image: url('resources/promo_apple_watch_ultra3__bwvslhbxx99e_large_2x.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; 
+  width: 50%;
+  margin-right: 10px; 
+  color: white; 
+  cursor: pointer;
+}
+.ultra{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.watch-ultra img{
+    width: 250px;
+}
+.airpods{
+    text-align: center;
+  background-image: url('resources/promo_airpodspro_3__f6xmza7bglei_large_2x.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; 
+  width: 50%;
+  cursor: pointer;
+}
+.trade{
+    text-align: center;
+  background-image: url('resources/promo_iphone_tradein__bugw15ka691e_large_2x.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh; 
+  width: 50%;
+  margin-right: 12px;
+  cursor: pointer;
+}
+.trade-in{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.trade-in img{
+    width: 170px;
+}
+.card{
+  text-align: center;
+  background-image: url(resources/promo_apple_card__5cm7draujpey_large_2x.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh; 
+  width: 50%;
+  cursor: pointer;
+}
+.ap-card{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.ap-card img{
+    width: 120px;
+}
+.par{
+    width: 75%;
+    margin: 0 auto;
+    font-size: 12px;
+    color: #9C9C9D;
+    padding-top: 20px;
+}
+.par a{
+    color: #D2D2D2;
+}
+.black{
+    background-color: #1D1D1F ;
+    text-align: justify;
+}
+.links{
+    display: flex;
+    margin: 0 auto;
+    width: 75%;
+    font-size: 12px;
+    /* padding-top: 20px; */
+    background-color: #1D1D1F;
+    color: #D2D2D2;
+}
+.links li{
+    list-style: none;
+    padding: 4px;
+    font-size: 12px;
+}
+.links h4{
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+.links li a{
+    display: block;
+    text-decoration: none;
+    color: #9C9C9D;
+}
+.links li a:hover{
+    text-decoration: underline;
+}
+.shoplearn{
+    /* margin-right: 60px; */
+    width: 20%;
+}
+.account{
+    /* margin-right: 80px; */
+    width: 20%;
+}
+.store-a{
+    /* margin-right: 80px; */
+    width: 20%;
+}
+.for-business{
+    /* margin-right: 80px; */
+    width: 20%;
+}
+.values{
+    width: 20%;
+}
+.bottom{
+    margin: 0 auto;
+    width: 75%;
+    
+}
+.bot{
+    color: white;
+    font-size: 12px;
+    opacity: 0.6;
+}
+.bot p{
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.bot p a{
+    /* color: dodgerblue; */
+    color: #06c;
+}
+/* .internal-wrap{
+    width: 75%;
+    margin: 0 auto;
+} */
+.link-wrap{
+    
+    display: flex;
+    font-size: 12px;
+    padding-bottom: 5px;
+}
+.link-wrap p{
+    padding-top: 15px;
+    padding-right: 20px;
+    color: white;
+    opacity: 0.6;
+}
+.bottom .link-wrap  a{
+    /* color: white;
+    opacity: 0.8; */
+    color: #F5F5F7;
+    text-decoration: none;
+    padding-top: 15px;
+    font-weight: lighter;
+}
+.link-wrap ul{
+    font-weight: lighter;
+    color: #F5F5F7;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 205px;
+}
+.link-wrap li{
+     list-style: none;
+     padding: 15px 5px;
+}
+.link-wrap li:hover{
+    text-decoration: underline;
+}
+.link-wrap a:hover{
+    text-decoration: underline;
+}
+.get{
+    padding: 10px;
+    width: 130px;
+    border-radius: 25px;
+    background-color: #0071E3;
+    border: none;
+    cursor: pointer;
+    margin-right: 18px;
+    margin-top: 10px;
+    color: white;
+}
+
+
+.buymac{
+    padding: 10px;
+    width: 70px;
+    border-radius: 25px;
+    border: 1px solid #0071E3;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    background-color: black;
+    color: #0071E3;
+}
+
+
+.buymac:hover{
+    background-color: #0071E3;
+    color: white;
+}
+
+.learn{
+    padding: 12px;
+    width: 128px;
+    border-radius: 25px;
+    background-color: #0071E3;
+    border: none;
+    cursor: pointer;
+    margin-right: 18px;
+    margin-top: 10px;
+    color: white;
+    font-size: 17px;
+}
+
+.shop{
+    padding: 12px;
+    width: 128px;
+    border-radius: 25px;
+    border: 1px solid #0071E3;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    background-color: white;
+    color: #0071E3;
+    font-size: 17px;
+}
+.shop:hover{
+    background-color: #0071E3;
+    color: white;
+}
+.buy{
+    padding: 10px;
+    width: 70px;
+    border-radius: 25px;
+    border: 1px solid #0071E3;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    color: #0071E3;
+    background-color: white;
+    font-size: 15px;
+}
+.app{
+    padding: 10px;
+    width: 100px;
+    border-radius: 25px;
+    border: 1px solid #0071E3;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    color: #0071E3;
+    background-color: white;
+    /* font-size: 15px; */
+}
+
+.try{
+    padding: 10px;
+    width: 90px;
+    border-radius: 25px;
+    border: 1px solid #0071E3;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    color: #0071E3;
+    background-color: white;
+}
+
+.buy:hover{
+    color: white;
+    background-color: #0071E3;
+}
+.app:hover{
+    color: white;
+    background-color: #0071E3;
+}
+.try:hover{
+    color: white;
+    background-color: #0071E3;
+}
+.butns .learn{
+    padding: 12px;
+    width: 128px;
+    border-radius: 25px;
+    background-color: #0071E3;
+    border: none;
+    cursor: pointer;
+    margin-right: 18px;
+    margin-top: 10px;
+    color: white;
+}
+.headi{
+    text-align: center;
+    font-size: 50px;
+}
+.Ente{
+    background-color: #F5F5F7;
+    margin: 0;
+}
+sup{
+    font-size: 10px;
+    font-weight: bold;
+}
+.Ente{
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+}
+.slides{
+     display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 15px;
+    padding: 5px;
+}
+.slide {
+    min-width: 70%;                
+    scroll-snap-align: center;
+    position: relative;
+    padding: 8px;
+}
+.slide img {
+    width: 100%;
+    display: block;
+}
+.slider{
+    width: 100%;
+    position: relative;
+}
+.slides::-webkit-scrollbar {
+    display: none;
+}
+.slider img{
+    width: 1000px ;
+    /* height: 80px; */
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.slider .row{
+    display: flex;
+    /* animation: slide 2s linear infinite; */
+}
+/* @keyframes slide{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(10px);
+    }
+} */
+/* .slider img:hover{
+    transform: translateZ(15px);
+    transition: 4s;
+} */
+ .slide button {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+
+.b{
+    text-decoration: none;  
+    color: inherit;       
+    display: block;   
+}

@@ -1,0 +1,16 @@
+{
+    "products":[
+        {
+            "product_url": "iphonese",
+            "product_img": "https://www.apple.com/v/iphone/home/bn/images/overview/hero/hero_iphone_14.jpg",
+            "product_link": "https://www.apple.com/shop/buy-iphone/iphone-14",
+            "product_name": "iphone SE"
+        },
+        {
+            "product_url": "iphone14",
+            "product_img": "https://www.apple.com/v/iphone/home/bn/images/overview/hero/hero_iphone_14.jpg",
+            "product_link": "https://www.apple.com/shop/buy-iphone/iphone-14",
+            "product_name": "iphone 14"
+        }
+    ]
+}
